@@ -1,0 +1,10 @@
+title       = "anaconda"
+baseURL     = "https://anaconda-cli.tamnd.com/"
+description = "A command line for anaconda."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/anaconda-cli"
